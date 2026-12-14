@@ -1,0 +1,16 @@
+# 登录态/凭据类文件绝不入库（虽然本技能不主动生成它们）
+*.json
+!package.json
+.env
+.env.*
+
+# 运行产物
+*.png
+*.log
+outputs/
+
+# 编辑器/系统
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
